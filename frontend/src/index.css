@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+    font-family: "Inter", sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    /* Shared design values */
+    --font-family: "Inter", sans-serif;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.07);
+
+    --transition: 180ms ease;
+}
+
+/* Light theme */
+:root,
+[data-theme="light"] {
+    color-scheme: light;
+
+    --bg-primary: #F5F2EB;
+    --bg-secondary: #FFFEFA;
+    --bg-tertiary: #EDEAE2;
+
+    --surface: #FFFEFA;
+    --surface-hover: #F8F5EF;
+
+    --text-primary: #26343B;
+    --text-secondary: #65747A;
+    --text-muted: #899397;
+
+    --border: #E7E2D8;
+    --border-strong: #D5CEC1;
+
+    --primary: #087F8C;
+    --primary-hover: #066A75;
+    --primary-soft: #E8F2EF;
+
+    --success: #16A34A;
+    --success-soft: #F0FDF4;
+
+    --warning: #D97706;
+    --warning-soft: #FFFBEB;
+
+    --danger: #DC2626;
+    --danger-soft: #FEF2F2;
+
+    --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    --bg-primary: #111827;
+    --bg-secondary: #1F2937;
+    --bg-tertiary: #273449;
+
+    --surface: #1F2937;
+    --surface-hover: #273449;
+
+    --text-primary: #F1F5F9;
+    --text-secondary: #CBD5E1;
+    --text-muted: #94A3B8;
+
+    --border: #374151;
+    --border-strong: #4B5563;
+
+    --primary: #22B8CF;
+    --primary-hover: #67D5E5;
+    --primary-soft: #16404B;
+
+    --success: #4ADE80;
+    --success-soft: #153B2A;
+
+    --warning: #FBBF24;
+    --warning-soft: #45351A;
+
+    --danger: #F87171;
+    --danger-soft: #451F25;
+
+    --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.16);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 320px;
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    font-family: var(--font-family);
+    color: var(--text-primary);
+    background: var(--bg-primary);
+    transition:
+        background-color var(--transition),
+        color var(--transition);
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#root {
+    min-height: 100vh;
+}
